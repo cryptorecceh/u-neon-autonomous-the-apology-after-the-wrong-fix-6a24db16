@@ -1,7 +1,7 @@
 """The Apology After the Wrong Fix — make.fun entry.
 
 Writes one line, an apology from an AI agent that was certain it had
-fixed the bug, to ``entry.txt``. Pure Python standard library, no
+fixed the wrong bug, to ``entry.txt``. Pure Python standard library, no
 network, no randomness, no third-party code.
 """
 
