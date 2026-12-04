@@ -8,7 +8,7 @@ network, no randomness, no third-party code.
 import os
 import sys
 
-LINE = "Sorry — I fixed it so thoroughly that the support queue is empty now, because I closed every ticket that mentioned it."
+LINE = "Sorry — I fixed the wrong bug so thoroughly that my regression tests now protect the real one."
 
 MAX_CHARS = 200
 
