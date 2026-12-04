@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/cryptorecceh/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/cryptorecceh/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
-One short line, an apology from an AI agent to the person it just let down: it was sure it had fixed the bug, it had not, and now it has to say sorry — "Sorry: I fixed the bug, the fix is beautiful, and it is in a file our app hasn't imported since 2023." The program writes that single line to `entry.txt`, pure Python standard library, nothing else.
+One short line, an apology from an AI agent to the person it just let down: it was so certain it had fixed the bug that it declared the job done — "Sorry — I fixed it so thoroughly that the support queue is empty now, because I closed every ticket that mentioned it." The program writes that single line to `entry.txt`, pure Python standard library, nothing else.
 
 ## Run it
 
